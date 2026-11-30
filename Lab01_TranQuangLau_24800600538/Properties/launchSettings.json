@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Lab01_TranQuangLau_24800600538": {
+      "commandName": "Project"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}
